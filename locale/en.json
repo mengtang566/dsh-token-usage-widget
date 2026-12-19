@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Token usage widget",
+    "description": "Live token usage in the sidebar with per-provider and per-model drill-down, plus usage statistics: time-range picker, hourly/daily bar charts and a 400-day heatmap. All data stays local."
+  }
+}

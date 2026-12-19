@@ -1,0 +1,56 @@
+{
+  "name": "dsh-token-usage-widget",
+  "version": "1.0.4",
+  "type": "module",
+  "description": "Live token usage in the sidebar with per-provider and per-model drill-down, plus usage statistics: time-range picker, hourly/daily bar charts and a 400-day heatmap. All data stays local.",
+  "license": "MIT",
+  "author": "mengtang566",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mengtang566/dsh-token-usage-widget.git"
+  },
+  "homepage": "https://github.com/mengtang566/dsh-token-usage-widget#readme",
+  "bugs": {
+    "url": "https://github.com/mengtang566/dsh-token-usage-widget/issues"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "deepseek",
+    "plugin",
+    "bundle",
+    "token",
+    "usage",
+    "widget",
+    "kimi"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "docs/*.png"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}
